@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <!-- Ask again for this page every time: it names the hashed build files of the newest build. -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes">
+    <title>Deep Shaft Defenders</title>
+    <link rel="icon" type="image/png" href="TemplateData/favicon.png">
+    <style>
+      html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #2b1d14; overflow: hidden; }
+      /* The canvas fills the window and follows its size; on a wide window the game draws its own portrait column (UiLayout.Column). */
+      #unity-canvas { display: block; width: 100%; height: 100%; background: #2b1d14; touch-action: none; }
+      #loading { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; color: #f5e9d4; font: 20px sans-serif; pointer-events: none; }
+    </style>
+  </head>
+  <body>
+    <canvas id="unity-canvas" tabindex="-1"></canvas>
+    <div id="loading">Loading…</div>
+    <script src="Build/b26c106e269cad4cad19507d4e482527.loader.js"></script>
+    <script>
+      var loading = document.querySelector("#loading");
+      createUnityInstance(document.querySelector("#unity-canvas"), {
+        arguments: [],
+        dataUrl: "Build/194fe145b106a69a19d9292d67ad9214.data.unityweb",
+        frameworkUrl: "Build/82ad2f719d51c8b25975299b6a6b3136.framework.js.unityweb",
+        codeUrl: "Build/3526c56161fc4a8515bedfc02d894668.wasm.unityweb",
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: "Pszemocny",
+        productName: "Deep Shaft Defenders",
+        productVersion: "1.0.62",
+        autoSyncPersistentDataPath: true,
+      }, function (progress) {
+        loading.textContent = "Loading… " + Math.round(progress * 100) + "%";
+      }).then(function () {
+        loading.remove();
+      }).catch(function (message) {
+        loading.textContent = message;
+      });
+    </script>
+  </body>
+</html>
