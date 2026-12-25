@@ -19,18 +19,18 @@
   <body>
     <canvas id="unity-canvas" tabindex="-1"></canvas>
     <div id="loading">Loading…</div>
-    <script src="Build/b34abc34bc1f4be4aee2eddeb3671213.loader.js"></script>
+    <script src="Build/5c286fe30d8f81b676df54a0ac451171.loader.js"></script>
     <script>
       var loading = document.querySelector("#loading");
       createUnityInstance(document.querySelector("#unity-canvas"), {
         arguments: [],
-        dataUrl: "Build/7410c922c5503de466f13857d07ce5b6.data.unityweb",
+        dataUrl: "Build/4d41f2eb1101a638d9a4f30711b230b4.data.unityweb",
         frameworkUrl: "Build/ea60896ab97d638445545f7dced33a01.framework.js.unityweb",
-        codeUrl: "Build/988a9f27bf5a3168a6475ab027285b81.wasm.unityweb",
+        codeUrl: "Build/c551d5acee265bb29683eb3770758e93.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "Pszemocny",
         productName: "Deep Shaft Defenders",
-        productVersion: "1.0.83",
+        productVersion: "1.0.84",
         autoSyncPersistentDataPath: true,
       }, function (progress) {
         loading.textContent = "Loading… " + Math.round(progress * 100) + "%";
